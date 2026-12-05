@@ -3,7 +3,7 @@
   "url": "https://aviperera.com/ai-resources/",
   "repository": "https://github.com/a-vip/awesome-ai-resources",
   "total_categories": 16,
-  "total_resources": 335,
+  "total_resources": 336,
   "categories": [
     {
       "id": "ai-governance",
@@ -3633,6 +3633,22 @@
           "pricing": "open-source",
           "facets": [
             "developer"
+          ],
+          "status": "active",
+          "featured": false,
+          "secondary": []
+        },
+        {
+          "slug": "whiteboard-ai-tutor",
+          "title": "Whiteboard AI Tutor",
+          "url": "https://github.com/molly554/whiteboard-ai-tutor",
+          "desc": "Structured drawing instructions, replayable whiteboard lessons and maintainer-run model comparisons; new generation requires API keys.",
+          "subsection": "Benchmarks & Full-Stack App Builders",
+          "pricing": "open-source",
+          "facets": [
+            "developer",
+            "learning",
+            "research"
           ],
           "status": "active",
           "featured": false,
