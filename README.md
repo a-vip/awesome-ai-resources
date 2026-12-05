@@ -375,6 +375,7 @@ _Agentic IDEs, open-model APIs, benchmarks, protocol standards, and full-stack b
 
 - [Artificial Analysis](https://artificialanalysis.ai/) — Independent benchmarking platform comparing AI models across speed, quality, and cost. Essential for developers choosing the right model for their use case. (`free` `academic` `developer` `research`)
 - [Arena (formerly Chatbot Arena / LMArena)](https://arena.ai/) — Crowd-sourced blind head-to-head evaluation leaderboard (now at arena.ai) benchmarking frontier text, vision, web, and coding models. (`free` `safety` `academic` `developer`)
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) — Structured drawing instructions, replayable whiteboard lessons and maintainer-run model comparisons; new generation requires API keys. (`open-source` `developer` `learning` `research`)
 ### AI App Builders & Benchmarks
 
 - [Bolt.new (StackBlitz)](https://bolt.new/) — One of the most impressive AI app builders — generates full-stack web applications in the browser from a prompt. Comparable to Lovable and v0. (`freemium` `academic` `research` `developer`)
