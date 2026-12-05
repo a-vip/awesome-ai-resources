@@ -1,6 +1,6 @@
 # Awesome AI Resources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Curated directory of **335** verified AI governance, safety, technical research, coding, creative, productivity, and funding resources across **16** categories.
+> Curated directory of **336** verified AI governance, safety, technical research, coding, creative, productivity, and funding resources across **16** categories.
 
 🌐 **[Browse the Interactive Visual Repository with Screenshots, Live Search & Multi-Facet Filters →](https://aviperera.com/ai-resources/)**
 
@@ -29,7 +29,7 @@ Maintained by [Avi Perera](https://aviperera.com/) (`@a-vip`). Every link is che
 - [🤖 Leading AI Platforms](#ai-platforms) (19)
 - [🚀 AI Productivity Tools](#productivity-tools) (21)
 - [🎨 AI Creative Tools](#creative-tools) (32)
-- [💻 AI Coding & Developer Tools](#coding-dev-tools) (36)
+- [💻 AI Coding & Developer Tools](#coding-dev-tools) (37)
 - [📰 AI Newsletters & Media](#newsletters-media) (20)
 - [💡 Community & Discussion Platforms](#communities) (12)
 - [📚 Continuous Learning Resources](#learning-resources) (16)
