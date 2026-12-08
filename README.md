@@ -485,7 +485,7 @@ _University open courseware, non-technical introductions, and career-transition 
 _Philanthropic funds, public science agencies, and research fellowships for AI safety and science._
 
 - [Coefficient Giving (formerly Open Philanthropy)](https://coefficientgiving.org/) — Major philanthropic funder (rebranded from Open Philanthropy in November 2025) supporting transformative AI governance, technical safety fellowships, biosecurity, and global health. (`free` `policy` `safety` `research`)
-- [Future of Life Institute](https://grants.futureoflife.org/) — Grants – https://grants.futureoflife.org/ Diverse grant opportunities for AI existential safety research, fellowships, and project proposals. (`free` `safety` `academic` `productivity`)
+- [Future of Life Institute](https://futureoflife.org/grantmaking/) — Grantmaking portal offering diverse funding opportunities for AI existential safety research, fellowships, and project proposals. (`free` `safety` `academic` `productivity`)
 - [Transformative AI Fund (EA Funds)](https://funds.effectivealtruism.org/funds/transformative-ai) — EA Funds’ dedicated AI grantmaking fund (successor to the closed Long-Term Future Fund), supporting technical AI safety, governance, and field-building grants. (`free` `safety` `policy` `research`)
 - [Survival and Flourishing Fund (SFF)](https://survivalandflourishing.fund/) — Funds organisations working at the intersection of AI safety and existential risk governance. (`free` `policy` `safety` `research`)
 - [UKRI](https://www.ukri.org/) — Apply for Funding – https://www.ukri.org/ Providing funding and support across diverse academic and industrial sectors in the UK. (`free` `academic` `research`)
