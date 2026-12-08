@@ -1,0 +1,3 @@
+# Runner-blocked endpoints (live in standard browsers; reset/reject GitHub Actions datacenter IPs)
+^https://incidentdatabase\.ai/?$
+^https://gemini\.google\.com/?$
