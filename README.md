@@ -279,6 +279,7 @@ _Writing, meeting intelligence, scheduling, and workflow automation tools._
 - [Fireflies.ai](https://fireflies.ai/) — Automatically records, transcribes, and summarises meetings across all major video platforms, with CRM integrations. Free tier available. (`freemium` `developer` `creative` `productivity`)
 - [Fathom](https://www.fathom.ai/) — AI meeting recorder that captures key moments and action items with exceptionally clean output. Free for individuals. Widely praised. (`free` `policy` `developer` `productivity`)
 - [Granola](https://www.granola.ai/) — Elegant AI meeting notes that enhance your own written notes with AI context. Popular with consultants and researchers. Free tier available. (`freemium` `safety` `productivity` `research`)
+- [ReMynd](https://remyndai.com/) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 ### Scheduling and Task Management
 
 - [Motion](https://www.usemotion.com/) — AI-powered calendar that automatically schedules tasks based on priorities and deadlines, reorganising your day in real time. Paid from $19/month. (`paid` `productivity`)
