@@ -3,7 +3,7 @@
   "url": "https://aviperera.com/ai-resources/",
   "repository": "https://github.com/a-vip/awesome-ai-resources",
   "total_categories": 16,
-  "total_resources": 335,
+  "total_resources": 336,
   "categories": [
     {
       "id": "ai-governance",
@@ -3633,6 +3633,22 @@
           "pricing": "open-source",
           "facets": [
             "developer"
+          ],
+          "status": "active",
+          "featured": false,
+          "secondary": []
+        },
+        {
+          "slug": "lynote-ai-study-agent",
+          "title": "Lynote AI Study Agent",
+          "url": "https://github.com/lynote-ai/ai-study-agent",
+          "desc": "A tutor skill with table-driven permissions and a scripted model-behavior benchmark; real-model runs require API keys.",
+          "subsection": "Benchmarks & Full-Stack App Builders",
+          "pricing": "open-source",
+          "facets": [
+            "developer",
+            "learning",
+            "research"
           ],
           "status": "active",
           "featured": false,
