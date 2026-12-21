@@ -1,6 +1,6 @@
 # Awesome AI Resources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Curated directory of **335** verified AI governance, safety, technical research, coding, creative, productivity, and funding resources across **16** categories.
+> Curated directory of **336** verified AI governance, safety, technical research, coding, creative, productivity, and funding resources across **16** categories.
 
 🌐 **[Browse the Interactive Visual Repository with Screenshots, Live Search & Multi-Facet Filters →](https://aviperera.com/ai-resources/)**
 
@@ -29,7 +29,7 @@ Maintained by [Avi Perera](https://aviperera.com/) (`@a-vip`). Every link is che
 - [🤖 Leading AI Platforms](#ai-platforms) (19)
 - [🚀 AI Productivity Tools](#productivity-tools) (21)
 - [🎨 AI Creative Tools](#creative-tools) (32)
-- [💻 AI Coding & Developer Tools](#coding-dev-tools) (36)
+- [💻 AI Coding & Developer Tools](#coding-dev-tools) (37)
 - [📰 AI Newsletters & Media](#newsletters-media) (20)
 - [💡 Community & Discussion Platforms](#communities) (12)
 - [📚 Continuous Learning Resources](#learning-resources) (16)
@@ -375,6 +375,8 @@ _Agentic IDEs, open-model APIs, benchmarks, protocol standards, and full-stack b
 
 - [Artificial Analysis](https://artificialanalysis.ai/) — Independent benchmarking platform comparing AI models across speed, quality, and cost. Essential for developers choosing the right model for their use case. (`free` `academic` `developer` `research`)
 - [Arena (formerly Chatbot Arena / LMArena)](https://arena.ai/) — Crowd-sourced blind head-to-head evaluation leaderboard (now at arena.ai) benchmarking frontier text, vision, web, and coding models. (`free` `safety` `academic` `developer`)
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) — A tutor skill with table-driven permissions and a scripted model-behavior benchmark; real-model runs require API keys. (`open-source` `developer` `learning` `research`)
+
 ### AI App Builders & Benchmarks
 
 - [Bolt.new (StackBlitz)](https://bolt.new/) — One of the most impressive AI app builders — generates full-stack web applications in the browser from a prompt. Comparable to Lovable and v0. (`freemium` `academic` `research` `developer`)
