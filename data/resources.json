@@ -3,7 +3,7 @@
   "url": "https://aviperera.com/ai-resources/",
   "repository": "https://github.com/a-vip/awesome-ai-resources",
   "total_categories": 16,
-  "total_resources": 335,
+  "total_resources": 336,
   "categories": [
     {
       "id": "ai-governance",
@@ -2890,6 +2890,21 @@
             "developer",
             "creative",
             "learning"
+          ],
+          "status": "active",
+          "featured": false,
+          "secondary": []
+        },
+        {
+          "slug": "maestro-ace-data-cloud",
+          "title": "Maestro by Ace Data Cloud",
+          "url": "https://studio.acedata.cloud/maestro",
+          "desc": "Creates a narrated, captioned draft from a brief and authorized reference media. Editors can revise a prior task, with metered generation.",
+          "subsection": "Video Generation",
+          "pricing": "paid",
+          "facets": [
+            "creative",
+            "developer"
           ],
           "status": "active",
           "featured": false,
