@@ -1,6 +1,6 @@
 # Awesome AI Resources [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Curated directory of **335** verified AI governance, safety, technical research, coding, creative, productivity, and funding resources across **16** categories.
+> Curated directory of **336** verified AI governance, safety, technical research, coding, creative, productivity, and funding resources across **16** categories.
 
 🌐 **[Browse the Interactive Visual Repository with Screenshots, Live Search & Multi-Facet Filters →](https://aviperera.com/ai-resources/)**
 
@@ -28,7 +28,7 @@ Maintained by [Avi Perera](https://aviperera.com/) (`@a-vip`). Every link is che
 - [📊 Cutting-Edge AI Research Blogs](#research-blogs) (15)
 - [🤖 Leading AI Platforms](#ai-platforms) (19)
 - [🚀 AI Productivity Tools](#productivity-tools) (21)
-- [🎨 AI Creative Tools](#creative-tools) (32)
+- [🎨 AI Creative Tools](#creative-tools) (33)
 - [💻 AI Coding & Developer Tools](#coding-dev-tools) (36)
 - [📰 AI Newsletters & Media](#newsletters-media) (20)
 - [💡 Community & Discussion Platforms](#communities) (12)
@@ -326,6 +326,7 @@ _Frontier image, video, audio, voice, and presentation generation studios._
 - [Pika (2.5)](https://pika.art/) — User-friendly AI video generator with creative editing features. Pika 2.5 features Pikaswaps, Pikaframes, and real-time PikaStream for agent chat applications. Still solid for fast social media iteration. Free tier available; paid from $8/month. (`paid` `developer` `creative`)
 - [HeyGen](https://www.heygen.com/) — AI avatar and talking-head video creation for professional communications and multilingual dubbing in 140+ languages. Free tier; paid from $24/month. (`paid` `developer` `creative`)
 - [Descript](https://www.descript.com/) — AI-powered video and podcast editing. Edit video like a document — delete words from the transcript to cut footage. Free tier available. (`freemium` `developer` `creative` `learning`)
+- [ViralForge](https://github.com/fendouai/ViralForge) — Local video structure analysis and editable project exports through CLI/MCP; video-generation adapters remain incomplete. (`open-source` `creative` `developer`)
 ### Audio and Music
 
 - [ElevenLabs](https://elevenlabs.io/) — The world’s leading AI voice synthesis platform. Creates natural, expressive speech in 30+ languages. Used for audiobooks, podcasting, and accessibility. Free tier; paid from $5/month. (`paid` `creative` `learning` `research`)

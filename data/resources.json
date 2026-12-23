@@ -3,7 +3,7 @@
   "url": "https://aviperera.com/ai-resources/",
   "repository": "https://github.com/a-vip/awesome-ai-resources",
   "total_categories": 16,
-  "total_resources": 335,
+  "total_resources": 336,
   "categories": [
     {
       "id": "ai-governance",
@@ -3093,6 +3093,21 @@
           "facets": [
             "creative",
             "productivity"
+          ],
+          "status": "active",
+          "featured": false,
+          "secondary": []
+        },
+        {
+          "slug": "viralforge",
+          "title": "ViralForge",
+          "url": "https://github.com/fendouai/ViralForge",
+          "desc": "Local video structure analysis and editable project exports through CLI/MCP; video-generation adapters remain incomplete.",
+          "subsection": "Video Generation",
+          "pricing": "open-source",
+          "facets": [
+            "creative",
+            "developer"
           ],
           "status": "active",
           "featured": false,
